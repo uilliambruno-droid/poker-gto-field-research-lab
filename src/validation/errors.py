@@ -1,0 +1,10 @@
+from enum import Enum
+
+
+class DataState(str, Enum):
+    LOADING = "CARREGANDO"
+    AVAILABLE = "DISPONÍVEL"
+    EMPTY_SAMPLE = "SEM_AMOSTRA"
+    NOT_AVAILABLE = "NAO_DISPONÍVEL"
+    SOURCE_ERROR = "ERRO_FONTE"
+    LOCAL_SAMPLE = "AMOSTRA_LOCAL"

@@ -1,0 +1,12 @@
+[
+  {
+    "variant": "NLHE",
+    "game_type": "cash",
+    "players": 6,
+    "position": "UTG",
+    "source": "fixture",
+    "big_blind": 1,
+    "effective_stack_bb": 100,
+    "actions": ["fold"]
+  }
+]

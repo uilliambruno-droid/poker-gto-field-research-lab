@@ -1,0 +1,25 @@
+[project]
+name = "poker-gto-field-research-lab"
+version = "0.1.0"
+description = "Laboratorio de pesquisa descritiva de poker na Fase 1"
+requires-python = ">=3.11"
+dependencies = [
+  "duckdb>=1.2,<2",
+  "httpx>=0.28,<1",
+  "pydantic>=2.10,<3",
+  "polars>=1.20,<2",
+  "plotly>=6.0,<7",
+  "streamlit>=1.42,<2",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.3,<9",
+  "pytest-cov>=6,<7",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]
+addopts = "-q"
+pythonpath = ["."]
